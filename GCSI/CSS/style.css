@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #111;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #f5c518;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #ccc;
+    font-size: 16px;
+}
+.menu a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    background: linear-gradient(90deg, #181818, #101010);
+    margin-bottom: 40px;
+    border-radius: 10px;
+}
+
+.hero-info {
+    max-width: 45%;
+}
+
+.hero-info h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-extra {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.director-photo {
+    width: 80px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #f5c518;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-primary:hover {
+    background: #d9aa15;
+}
+
+.hero-image {
+    width: 45%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+/* A SEGUIR */
+.aside {
+    padding: 0 40px;
+}
+
+.aside h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.aside-item {
+    display: flex;
+    gap: 15px;
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.aside-item img {
+    width: 160px;
+    border-radius: 6px;
+}
+
+/* FEATURED */
+.featured {
+    padding: 40px;
+}
+
+.featured h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.card-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.card {
+    min-width: 180px;
+    text-align: center;
+    cursor: pointer;
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.card p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ddd;
+}
